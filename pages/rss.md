@@ -1,7 +1,6 @@
 
 ---
-title: RSS 订阅
-description: 订阅红柒的个人博客
+订阅红柒的个人博客
 ---
 
 # RSS 订阅
