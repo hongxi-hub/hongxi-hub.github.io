@@ -55,7 +55,6 @@ export const createRssFile = async (config, themeConfig) => {
       author: [
         {
           name: siteMeta.author.name,
-          email: siteMeta.author.email,
           link: siteMeta.author.link,
         },
       ],
