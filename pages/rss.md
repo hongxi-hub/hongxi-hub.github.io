@@ -20,3 +20,4 @@
 - [Inoreader](https://www.inoreader.com/)
 - [Feedly](https://feedly.com/)
 - [NewsBlur](https://newsblur.com/)
+- [Zotero](https://www.zotero.org/)
