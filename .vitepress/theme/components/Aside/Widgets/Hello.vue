@@ -230,4 +230,43 @@ onBeforeUnmount(() => {
     }
   }
 }
+  // 神秘提示弹窗
+  .mystery-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+
+    .mystery-modal {
+      width: 280px;
+      padding: 30px;
+      border-radius: 12px;
+      background: var(--main-card-background);
+      color: var(--main-font-color);
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+
+      p {
+        margin: 0 0 20px;
+        font-size: 16px;
+      }
+
+      button {
+        padding: 6px 18px;
+        border: none;
+        border-radius: 6px;
+        background: var(--main-color);
+        color: var(--main-card-background);
+        cursor: pointer;
+        transition: transform 0.2s;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
 </style>
