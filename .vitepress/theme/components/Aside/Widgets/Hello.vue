@@ -17,9 +17,33 @@
         <a href="https://github.com/hongxi-hub/" target="_blank" class="social-link">
           <i class="iconfont icon-github"></i>
         </a>
-        <a href="mailto:one@imsyy.top" target="_blank" class="social-link">
+        <span
+          class="social-link"
+          role="button"
+        >
           <i class="iconfont icon-email"></i>
-        </a>
+        </span>
+      </div>
+    </div>
+        <!-- 神秘提示弹窗 -->
+    <div
+      v-if="showMystery"
+      class="mystery-overlay"
+      @click.self="showMystery = false"
+    >
+      <div
+        class="mystery-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="提示"
+      >
+        <p>保持神秘</p>
+        <button
+          type="button"
+          @click="showMystery = false"
+        >
+          关闭
+        </button>
       </div>
     </div>
   </div>
@@ -34,6 +58,8 @@ const { site, theme } = useData();
 const helloClick = ref(0);
 const helloTimeOut = ref(null);
 const helloText = ref(getGreetings());
+// 控制神秘提示弹窗
+const showMystery = ref(false);
 
 // 恢复问候语
 const resetHello = () => {
