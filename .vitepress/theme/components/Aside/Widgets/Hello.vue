@@ -20,6 +20,7 @@
         <span
           class="social-link"
           role="button"
+          @click="showMystery = true"
         >
           <i class="iconfont icon-email"></i>
         </span>
