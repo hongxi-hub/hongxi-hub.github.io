@@ -44,8 +44,11 @@ export const createRssFile = async (config, themeConfig) => {
     // 添加文章
     feed.addItem({
       title,
-      id: `${hostLink}${url}`,
-      link: `${hostLink}${url}`,
+      // id: `${hostLink}${url}`,
+      // link: `${hostLink}${url}`,
+      // 调整了链接生成方式，避免合成链接时的双斜杠路径错误，红柒
+      id: new URL(url, hostLink).href,
+      link: new URL(url, hostLink).href,
       description,
       date,
       // updated,
