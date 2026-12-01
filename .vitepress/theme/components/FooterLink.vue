@@ -18,6 +18,7 @@
       </a>
       <div class="logo" title="返回顶部" @click="smoothScrolling">
         <img :src="siteMeta.author.cover" alt="author" class="author" />
+        <span class="mystery-text">保持神秘</span>
       </div>
       <a
         v-for="(item, index) in socialLinkData.second"
