@@ -24,16 +24,16 @@ import Link from "@/views/Link.vue";
 - 名称：`红柒`
 - 描述：`建站小白，分享生活`
 - 地址：`https://hongxi-hub.github.io/`
-- 头像：`https://blog.24811213.xyz/favicon.ico`
-- 站点图片：`https://s0.wp.com/mshots/v1/https://blog.24811213.xyz/?w=400&h=300`
+- 头像：`https://blog.24811213.xyz/favicon.ico`“暂未设置”
+- 站点图片：`https://s0.wp.com/mshots/v1/https://blog.24811213.xyz/?w=400&h=300`“暂未设置”
 - 订阅：`https://hongxi-hub.github.io/rss.xml`
 
 ```yml
-- name: 九天之上
-  desc: 又菜又爱玩，万事都不难
+- name: 红柒
+  desc: 建站小白，分享生活
   url: https://hongxi-hub.github.io/rss.xml
-  avatar: https://blog.24811213.xyz/favicon.ico
-  screenshot: https://s0.wp.com/mshots/v1/https://blog.24811213.xyz/?w=400&h=300
+  avatar: https://blog.24811213.xyz/favicon.ico“暂未设置”
+  screenshot: https://s0.wp.com/mshots/v1/https://blog.24811213.xyz/?w=400&h=300“暂未设置”
   rss: https://hongxi-hub.github.io/rss.xml
 ```
 
