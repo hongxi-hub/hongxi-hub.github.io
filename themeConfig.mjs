@@ -160,11 +160,6 @@ export const themeConfig = {
           url: "https://www.freeconvert.com/",
         },
         {
-          icon: "https://ctool.dev/favicon.ico",
-          name: "开发工具",
-          url: "https://ctool.dev/",
-        },
-        {
           icon: "https://suburl.v1.mk/favicon.ico",
           name: "图片压缩",
           url: "https://imgtool.v1.mk/",
@@ -216,8 +211,8 @@ export const themeConfig = {
       {
         text: "云端平台",
         items: [
-          { text: "github", link: "https://github.com/", newTab: true },
-          { text: "inaturalist", link: "https://www.inaturalist.org/", newTab: true },
+          { text: "github", link: "https://github.com/hongxi-hub", newTab: true },
+          { text: "inaturalist", link: "https://www.inaturalist.org/people/3770879", newTab: true },
           { text: "deepseek", link: "https://chat.deepseek.com/", newTab: true },
           { text: "Sci-Hub", link: "https://www.sci-hub.st/", newTab: true },
         ],
