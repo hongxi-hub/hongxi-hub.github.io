@@ -166,6 +166,16 @@ export const themeConfig = {
         },
       ],
     },
+    {
+    name: "脚本工具箱",
+    list: [
+            {
+              icon: "https://www.python.org/static/favicon.ico",
+              name: "Python 脚本",
+              url: "/pages/scripts/",
+            },
+          ],
+    },
   ],
   // 封面配置
   cover: {
