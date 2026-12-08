@@ -48,7 +48,7 @@ description: 日常工作与数据处理中使用的 Python 实用脚本，提�
 - 默认只读取指定目录下的 `.py` 文件，不递归读取子目录；可通过配置调整。
 - 非 UTF-8 编码的源文件可能无法正常读取。
 
-**脚本下载：** [Python 源代码批量汇总.py](/scriptscollect-python-scripts.py)
+**脚本下载：** [Python 源代码批量汇总.py](/public/scripts/collect-python-scripts.py)
 
 ---
 
@@ -105,7 +105,7 @@ pip install pypdf
 - 输出文件应与输入文件区分，避免覆盖原始文件。
 - 加密 PDF 可能无法直接处理；书签、表单、注释等特殊 PDF 结构不保证完整保留。
 
-**脚本下载：** [PDF 插入合并.py](/scripts/pdf-insert.py)
+**脚本下载：** [PDF 插入合并.py](/public/scripts/pdf-insert.py)
 
 ---
 
@@ -166,7 +166,7 @@ pip install Pillow python-docx
 - 输出目录中同名 Word 文档可能被覆盖。
 - 页面尺寸应以脚本实际设置为准。
 
-**脚本下载：** [批量图片转 Word.py](/scripts/images-to-word.py)
+**脚本下载：** [批量图片转 Word.py](/public/scripts/images-to-word.py)
 
 ---
 
