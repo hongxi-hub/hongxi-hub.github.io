@@ -59,6 +59,12 @@ export default withPwa(
     },
     // 构建排除
     srcExclude: ["**/README.md", "**/TODO.md"],
+    // 忽略 Python 脚本下载链接的死链检查
+    ignoreDeadLinks: [
+      "/scripts/collect-python-scripts.py",
+      "/scripts/pdf-insert.py",
+      "/scripts/images-to-word.py",
+    ],
     // transformHead
     transformPageData: async (pageData) => {
       // canonical URL
