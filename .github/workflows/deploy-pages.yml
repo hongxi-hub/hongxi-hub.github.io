@@ -34,6 +34,22 @@ jobs:
         run: |
           pnpm install
           pnpm build
+      - name: Check generated static files
+        run: |
+          echo "===== Repository public/scripts ====="
+          ls -lah public/scripts/
+
+          echo "===== VitePress dist/scripts ====="
+          if [ -d ".vitepress/dist/scripts" ]; then
+            ls -lah .vitepress/dist/scripts/
+          else
+            echo "ERROR: dist/scripts does not exist"
+          fi
+
+          echo "===== Check required files ====="
+          test -f .vitepress/dist/scripts/collect-python-scripts.py
+          test -f .vitepress/dist/scripts/pdf-insert.py
+          test -f .vitepress/dist/scripts/images-to-word.py
 
       # 将静态文件部署到 pages 分支
       - name: Deploy to GitHub Pages
